@@ -1,0 +1,31 @@
+{
+  "exp": {
+    "name": "segmentation",
+    "gpu_ids": [0],
+    "exp_dir": "experiments"
+  },
+  "data": {
+    "data_dir": "data",
+    "batch_size": 1,
+    "num_workers": 0
+  },
+  "model": {
+    "c_in": 3,
+    "n_classes": 2
+  },
+  "trainer": {
+    "num_epochs": 50,
+    "loss": "DiceLoss",
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "momentum": 0.99,
+    "weight_decay": 0.0005,
+    "lr_scheduler": "steplr",
+    "step_size": 5,
+    "gamma": 0.5
+  },
+  "logger": {
+    "splits": ["train", "valid"],
+    "metrics": ["loss", "iou", "dsc"]
+  }
+}
