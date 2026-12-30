@@ -1,1 +1,1 @@
-For noncommercial academic use.
+For noncommercial academic use.For guiding thought only.
